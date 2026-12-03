@@ -1,0 +1,17 @@
+word,corr_word,set_numb
+молоко,right,1
+чашка,left,1
+рожь,right,2
+хлеб,left,2
+фрукт,left,3
+груша,right,3
+фильм,left,4
+телевизор,right,4
+радость,left,5
+подарое,right,5
+море,left,6
+галька,right,6
+лев,left,7
+царь,right,7
+книга,left,8
+шрифт,right,8
